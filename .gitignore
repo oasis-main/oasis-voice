@@ -14,3 +14,6 @@ weights/
 *.egg-info/
 build/
 dist/
+
+# Planning boards stay out of this public repository.
+.swarm/

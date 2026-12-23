@@ -129,7 +129,7 @@ async def test_clone_voice_rejected(fake_piper):
         await backend.speak("hi", VoiceRef(voice_id="clone:abc", kind="clone"))
 
 
-# ────────────── voice enumeration (CLAW-107 Phase 1) ──────────────
+# ────────────── voice enumeration ──────────────
 #
 # GET /v1/voices used to be a stub returning empty lists, so a bot could not
 # discover what voices existed and therefore could not choose one. These cover
