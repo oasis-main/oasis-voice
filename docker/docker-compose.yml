@@ -1,5 +1,5 @@
-# Docker Compose for oasis-voice. Two profiles: cpu (cloud MVP) and
-# gpu (Nimbus / oasis-ai pro tier). Same service name, same port, different
+# Docker Compose for oasis-voice. Two profiles: cpu (lite tiers) and
+# gpu (GPU tiers; no adapter yet). Same service name, same port, different
 # image and tier env. Sketch.
 
 services:

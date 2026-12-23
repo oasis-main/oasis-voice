@@ -1,4 +1,4 @@
-# Dockerfile.gpu — Nimbus & oasis-ai pro tiers. CUDA + vLLM + vllm-omni.
+# Dockerfile.gpu — GPU tiers (stream-pro, clone-pro). CUDA + vLLM + vllm-omni.
 # Target: 16GB VRAM minimum (Voxtral-Realtime + CosyVoice 2 each need ~16GB).
 # If you only need one of stream-pro / clone-pro at a time, this fits on one card.
 #

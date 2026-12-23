@@ -177,7 +177,7 @@ def test_voice_clone_unsupported(client):
     assert r.status_code == 501
 
 
-# ────────────── GET /v1/voices (CLAW-107 Phase 1) ──────────────
+# ────────────── GET /v1/voices ──────────────
 
 
 def test_list_voices_enumerates_presets(client):
