@@ -5,7 +5,7 @@ Reads VOICE_STT_TIER and VOICE_TTS_TIER from the env, looks them up in the
 registry, and verifies the host can actually run them (GPU presence, VRAM
 budget). Loud, early failure beats a silent fallback at first request.
 
-This is the one place "the cloud MVP" and "Nimbus" deployments differ.
+This is the one place where a CPU deployment and a GPU deployment differ.
 Same code, same config keys, just different env values.
 """
 
